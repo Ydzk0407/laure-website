@@ -12,7 +12,7 @@ html {
 body {
     font-family: 'Inter', sans-serif;
     background-color: #FFFBF5;
-    color: #2b1b10;
+    color: #2B1B10;
     line-height: 1.6;
 }
 
@@ -20,6 +20,12 @@ h1, h2, h3, .logo {
     font-family: 'Fraunces', 'Noto Serif', serif;
     color: #8A5A2B;
 }
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
 
 header {
     position: sticky;
@@ -47,13 +53,14 @@ header {
 nav a {
     margin-left: 24px;
     text-decoration: none;
-    color: #2b1b10;
+    color: #2B1B10;
     font-weight: 600;
 }
 
 nav a:hover {
     color: #E0A030;
 }
+
 
 .button {
     display: inline-block;
@@ -67,7 +74,9 @@ nav a:hover {
 
 .button:hover {
     background-color: #E0A030;
+    color: #2B1B10;
 }
+
 
 .hero {
     display: flex;
@@ -81,7 +90,7 @@ nav a:hover {
     width: 480px;
 }
 
-.hero h1 { 
+.hero h1 {
     font-size: 56px;
     line-height: 1.1;
     margin-bottom: 16px;
@@ -99,101 +108,139 @@ nav a:hover {
     border-radius: 16px;
 }
 
-.highlights, .menu, .about, .gallery, .contact { 
-    padding: 60px 8%; 
+
+.highlights, .menu, .about, .gallery, .contact {
+    padding: 60px 8%;
 }
 
-.menu, .gallery { 
-    background-color: #FFF4E0; }
-
-h2 { 
-    font-size: 36px; margin-bottom: 24px; 
+.menu, .gallery {
+    background-color: #FFF4E0;
 }
 
 
-.cards { 
-    display: flex; gap: 24px; 
+.cards {
+    display: flex;
+    gap: 24px;
 }
 
 .card {
-  flex: 1;
-  padding: 24px;
-  background-color: #FFF4E0;
-  border-radius: 16px;
+    flex: 1;
+    padding: 24px;
+    background-color: #FFF4E0;
+    border-radius: 16px;
 }
 
-.card h3 { 
-    margin-bottom: 8px; }
+.card h3 {
+    margin-bottom: 8px;
+}
 
 
-.tabs { 
-    display: flex; gap: 12px; margin-bottom: 24px; 
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
 }
 
 .tab {
-  font-family: 'Inter', sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-  padding: 10px 24px;
-  border: 2px solid #8A5A2B;
-  border-radius: 30px;
-  background-color: transparent;
-  color: #8A5A2B;
-  cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 24px;
+    border: 2px solid #8A5A2B;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #8A5A2B;
+    cursor: pointer;
 }
 
-.tab:hover { 
-    border-color: #E0A030; 
+.tab:hover {
+    border-color: #E0A030;
 }
 
-.tab.active { 
-    background-color: #8A5A2B; color: #FFFBF5; 
+.tab.active {
+    background-color: #8A5A2B;
+    color: #FFFBF5;
 }
 
-.panel { 
-    display: none; flex-wrap: wrap; gap: 24px; 
+.panel {
+    display: none;
+    flex-wrap: wrap;
+    gap: 24px;
 }
 
-.panel.active { 
-    display: flex; 
+.panel.active {
+    display: flex;
 }
 
 .item {
-  width: 280px;
-  padding: 20px;
-  background-color: #FFFBF5;
-  border-radius: 16px;
+    width: 280px;
+    padding: 20px;
+    background-color: #FFFBF5;
+    border-radius: 16px;
 }
 
-.item h3 { 
-    margin-bottom: 4px; 
+.item h3 {
+    margin-bottom: 4px;
 }
 
-.item p { 
-    color: #8A5A2B; font-weight: 600; 
-}
-
-.about p { 
-    max-width: 700px; font-size: 18px; 
-}
-
-.gallery-grid { 
-    display: flex; flex-wrap: wrap; gap: 20px; 
-}
-.gallery-grid img {
-  width: 340px;
-  height: 240px;
-  object-fit: cover;
-  border-radius: 16px;
-}
-
-nav a {
-    margin-left: 24px;
-    text-decoration: none;
-    color: #2b1b10;
+.item p {
+    color: #8A5A2B;
     font-weight: 600;
 }
 
-nav a:hover {
+
+.about p {
+    max-width: 700px;
+    font-size: 18px;
+}
+
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 340px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.04);
+}
+
+
+.contact-grid {
+    display: flex;
+    gap: 40px;
+}
+
+.contact-grid div {
+    width: 400px;
+}
+
+.contact-grid p {
+    margin-bottom: 12px;
+}
+
+.contact-grid iframe {
+    width: 600px;
+    height: 320px;
+    border: 0;
+    border-radius: 16px;
+}
+
+
+footer {
+    padding: 28px 8%;
+    text-align: center;
+    background-color: #8A5A2B;
+    color: #FFF4E0;
+}
+
+footer a {
     color: #E0A030;
 }
