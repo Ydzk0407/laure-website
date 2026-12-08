@@ -12,13 +12,13 @@ html {
 body {
     font-family: 'Inter', sans-serif;
     background-color: #FFFBF5;
-    color: #2B1B10;
+    color: #1F130B;
     line-height: 1.6;
 }
 
 h1, h2, h3, .logo {
     font-family: 'Fraunces', 'Noto Serif', serif;
-    color: #8A5A2B;
+    color: #6B3F17;
 }
 
 h2 {
@@ -35,7 +35,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 14px 8%;
-    background-color: #FFF4E0;
+    background-color: #FBE8C8;
 }
 
 .logo {
@@ -53,18 +53,18 @@ header {
 nav a {
     margin-left: 24px;
     text-decoration: none;
-    color: #2B1B10;
+    color: #1F130B;
     font-weight: 600;
 }
 
 nav a:hover {
-    color: #E0A030;
+    color: #944F00;
 }
 
 
 .button {
     display: inline-block;
-    background-color: #8A5A2B;
+    background-color: #6B3F17;
     color: #FFFBF5;
     padding: 12px 28px;
     border-radius: 30px;
@@ -74,7 +74,7 @@ nav a:hover {
 
 .button:hover {
     background-color: #E0A030;
-    color: #2B1B10;
+    color: #1F130B;
 }
 
 
@@ -114,7 +114,7 @@ nav a:hover {
 }
 
 .menu, .gallery {
-    background-color: #FFF4E0;
+    background-color: #FBE8C8;
 }
 
 
@@ -126,7 +126,7 @@ nav a:hover {
 .card {
     flex: 1;
     padding: 24px;
-    background-color: #FFF4E0;
+    background-color: #FBE8C8;
     border-radius: 16px;
 }
 
@@ -146,10 +146,10 @@ nav a:hover {
     font-size: 16px;
     font-weight: 600;
     padding: 10px 24px;
-    border: 2px solid #8A5A2B;
+    border: 2px solid #6B3F17;
     border-radius: 30px;
     background-color: transparent;
-    color: #8A5A2B;
+    color: #6B3F17;
     cursor: pointer;
 }
 
@@ -158,7 +158,7 @@ nav a:hover {
 }
 
 .tab.active {
-    background-color: #8A5A2B;
+    background-color: #6B3F17;
     color: #FFFBF5;
 }
 
@@ -193,7 +193,7 @@ nav a:hover {
 
 .item p {
     padding: 0 20px 20px;
-    color: #8A5A2B;
+    color: #6B3F17;
     font-weight: 600;
 }
 
@@ -246,12 +246,12 @@ nav a:hover {
 footer {
     padding: 28px 8%;
     text-align: center;
-    background-color: #8A5A2B;
-    color: #FFF4E0;
+    background-color: #6B3F17;
+    color: #FBE8C8;
 }
 
 footer a {
-    color: #E0A030;
+    color: #FFD27A;
 }
 
 @media (max-width: 900px) {
