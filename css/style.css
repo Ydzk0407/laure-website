@@ -174,16 +174,25 @@ nav a:hover {
 
 .item {
     width: 280px;
-    padding: 20px;
     background-color: #FFFBF5;
     border-radius: 16px;
+    overflow: hidden;
+}
+
+.item img {
+    display: block;
+    width: 280px;
+    height: 190px;
+    object-fit: cover;
 }
 
 .item h3 {
+    padding: 16px 20px 0;
     margin-bottom: 4px;
 }
 
 .item p {
+    padding: 0 20px 20px;
     color: #8A5A2B;
     font-weight: 600;
 }
@@ -243,4 +252,46 @@ footer {
 
 footer a {
     color: #E0A030;
+}
+
+@media (max-width: 900px) {
+    .hero, .cards, .contact-grid {
+        flex-direction: column;
+    }
+
+    .hero-text, .contact-grid div, .contact-grid iframe {
+        width: 100%;
+    }
+
+    .hero img, .gallery-grid img {
+        max-width: 100%;
+    }
+
+    .panel.active, .gallery-grid {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    html {
+        scroll-padding-top: 110px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero img {
+        height: 400px;
+    }
 }
