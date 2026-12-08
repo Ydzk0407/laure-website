@@ -11,14 +11,14 @@ html {
 
 body {
     font-family: 'Inter', sans-serif;
-    background-color: #FFFBF5;
-    color: #1F130B;
+    background-color: #F6E7CC;
+    color: #1A0F07;
     line-height: 1.6;
 }
 
 h1, h2, h3, .logo {
     font-family: 'Fraunces', 'Noto Serif', serif;
-    color: #6B3F17;
+    color: #5A3210;
 }
 
 h2 {
@@ -35,7 +35,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 14px 8%;
-    background-color: #FBE8C8;
+    background-color: #E6C58A;
 }
 
 .logo {
@@ -53,19 +53,19 @@ header {
 nav a {
     margin-left: 24px;
     text-decoration: none;
-    color: #1F130B;
+    color: #1A0F07;
     font-weight: 600;
 }
 
 nav a:hover {
-    color: #944F00;
+    color: #7A3A00;
 }
 
 
 .button {
     display: inline-block;
-    background-color: #6B3F17;
-    color: #FFFBF5;
+    background-color: #5A3210;
+    color: #FFF6E6;
     padding: 12px 28px;
     border-radius: 30px;
     text-decoration: none;
@@ -73,8 +73,8 @@ nav a:hover {
 }
 
 .button:hover {
-    background-color: #E0A030;
-    color: #1F130B;
+    background-color: #D9922B;
+    color: #1A0F07;
 }
 
 
@@ -114,7 +114,7 @@ nav a:hover {
 }
 
 .menu, .gallery {
-    background-color: #FBE8C8;
+    background-color: #E6C58A;
 }
 
 
@@ -126,7 +126,7 @@ nav a:hover {
 .card {
     flex: 1;
     padding: 24px;
-    background-color: #FBE8C8;
+    background-color: #E6C58A;
     border-radius: 16px;
 }
 
@@ -146,20 +146,20 @@ nav a:hover {
     font-size: 16px;
     font-weight: 600;
     padding: 10px 24px;
-    border: 2px solid #6B3F17;
+    border: 2px solid #5A3210;
     border-radius: 30px;
     background-color: transparent;
-    color: #6B3F17;
+    color: #5A3210;
     cursor: pointer;
 }
 
 .tab:hover {
-    border-color: #E0A030;
+    border-color: #D9922B;
 }
 
 .tab.active {
-    background-color: #6B3F17;
-    color: #FFFBF5;
+    background-color: #5A3210;
+    color: #FFF6E6;
 }
 
 .panel {
@@ -174,7 +174,7 @@ nav a:hover {
 
 .item {
     width: 280px;
-    background-color: #FFFBF5;
+    background-color: #F6E7CC;
     border-radius: 16px;
     overflow: hidden;
 }
@@ -193,7 +193,7 @@ nav a:hover {
 
 .item p {
     padding: 0 20px 20px;
-    color: #6B3F17;
+    color: #5A3210;
     font-weight: 600;
 }
 
@@ -246,8 +246,8 @@ nav a:hover {
 footer {
     padding: 28px 8%;
     text-align: center;
-    background-color: #6B3F17;
-    color: #FBE8C8;
+    background-color: #5A3210;
+    color: #F6E7CC;
 }
 
 footer a {
